@@ -24,7 +24,7 @@ I'm currently building a portfolio one project at a time, focusing on **end-to-e
 
 -  Focused on **retail analytics, demand forecasting, and business intelligence**
 -  Always learning — currently pursuing the **IBM AI Engineering** professional certificate
--  Ask me about **Python, forecasting (LightGBM · Prophet · SARIMA), or Power BI**
+
 
 ---
 
