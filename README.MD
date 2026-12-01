@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Raúl García</h1>
 
 <p align="center">
-  <b>Information Systems Graduate › Data Analyst</b><br>
+  <b>Data Analyst | SQL & SAP HANA | Python Forecasting | Power BI</b><br>
   Turning data into decisions with Python, SQL & Power BI
 </p>
 
@@ -18,7 +18,7 @@
 
 ##  About Me
 
-I hold a **Licentiate degree in Administrative Information Systems** and am transitioning into **Data Analytics & Data Science**, driven by a simple idea: data is only valuable when it leads to a better decision. My background in information systems gives me a structured, problem-solving mindset that I now apply to the full analytics workflow — from cleaning messy datasets to building predictive models and communicating results through clear dashboards.
+**Data Analyst and IT lead** with **10 years working with SAP Business One** and **6+ years writing SQL and SAP HANA code**. I manage the **SAP Business One on HANA** environment of an agro-industrial company, and I combine that ERP background with **Python, machine learning and Power BI** to turn business data into decisions. I hold a **Licentiate degree in Administrative Information Systems** from UNICAES.
 
 I'm currently building a portfolio one project at a time, focusing on **end-to-end** work: not just training a model, but framing the business question, engineering the data, evaluating rigorously, and presenting insights stakeholders can act on.
 
@@ -52,6 +52,9 @@ I'm currently building a portfolio one project at a time, focusing on **end-to-e
 **Languages & Analysis**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![SAP HANA (SQLScript)](https://img.shields.io/badge/SAP_HANA_%28SQLScript%29-0FAAFF?style=flat&logo=sap&logoColor=white)
+![SAP Business One](https://img.shields.io/badge/SAP_Business_One-0070F2?style=flat&logo=sap&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
 
@@ -84,9 +87,9 @@ End-to-end demand forecasting on the Corporación Favorita grocery dataset. Comp
 A seven-notebook analytics pipeline taking raw retail data from exploration through cleaning, pivots, and visualization — ending in **time-series forecasting with SARIMA and Prophet**. Surfaces business insights like loss-making sub-categories hidden behind strong sales.  
 `Python` · `pandas` · `SARIMA` · `Prophet` · `Seaborn`
 
-###  [Production Planning – HANA Migration](https://github.com/Edugar97/Production-planning-hana-migration)
-A model that predicts how many weekly units the company needs depending on its production stage.  
-`Python` · `Machine Learning`
+###  [Production Planning: SQL Server to SAP HANA Migration](https://github.com/Edugar97/Production-planning-hana-migration)
+Migrated a 900+ line production-planning stored procedure from SQL Server to SAP HANA (SQLScript) using the PACE method. Rewrote the logic with HANA-native, set-based code, validated identical results and cut code complexity by 40–60%. Includes a PACE report, a technical deep-dive with before/after comparisons and sanitized SQL excerpts.  
+`SQL Server` · `SAP HANA` · `SQLScript` · `PACE`
 
 
 
