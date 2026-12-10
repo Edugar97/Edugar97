@@ -22,8 +22,8 @@
 
 I'm currently building a portfolio one project at a time, focusing on **end-to-end** work: not just training a model, but framing the business question, engineering the data, evaluating rigorously, and presenting insights stakeholders can act on.
 
--  Focused on **retail analytics, demand forecasting, and business intelligence**
--  Always learning — currently pursuing the **IBM AI Engineering** professional certificate
+-  Focused on **retail analytics, demand forecasting, and business intelligence**, and increasingly on **applied AI (LLMs and RAG)**
+-  Always learning — recently completed the **IBM AI Engineering** Professional Certificate (deep learning, LLM fine-tuning, RAG with LangChain)
 
 
 ---
@@ -41,9 +41,9 @@ I'm currently building a portfolio one project at a time, focusing on **end-to-e
 |---|---|---|---|
 | **Machine Learning Specialization** | Stanford Online & DeepLearning.AI *(Andrew Ng)* | Nov 2025 | [✓ Verify](https://coursera.org/verify/specialization/SQOUL6F935FS) |
 | **Google Advanced Data Analytics** | Google | Apr 2026 | [✓ Verify](https://coursera.org/verify/professional-cert/PIHVKGT5DC2O) |
-| **IBM AI Engineering** *(in progress)* | IBM | 2026 | — |
+| **IBM AI Engineering** | IBM | Dec 2026 | [✓ Verify](https://coursera.org/verify/professional-cert/FUF1V1N972JS) |
 
-<sub>The **Machine Learning Specialization** covered supervised learning (linear/logistic regression, neural networks, decision trees), unsupervised learning (clustering, anomaly detection), recommender systems, and reinforcement learning. The **Google Advanced Data Analytics** certificate spanned Python, statistics, regression analysis, and machine learning across 7 hands-on courses plus a capstone.</sub>
+<sub>The **Machine Learning Specialization** covered supervised learning (linear/logistic regression, neural networks, decision trees), unsupervised learning (clustering, anomaly detection), recommender systems, and reinforcement learning. The **Google Advanced Data Analytics** certificate spanned Python, statistics, regression analysis, and machine learning across 7 hands-on courses plus a capstone. The **IBM AI Engineering** certificate (13 courses) covered deep learning with Keras, TensorFlow and PyTorch, transformer-based NLP and LLM fine-tuning with Hugging Face, and two hands-on projects: a deep learning capstone and a generative AI application built with RAG and LangChain.</sub>
 
 ---
 
@@ -63,6 +63,13 @@ I'm currently building a portfolio one project at a time, focusing on **end-to-e
 ![LightGBM](https://img.shields.io/badge/LightGBM-9ACD32?style=flat&logoColor=white)
 ![Prophet](https://img.shields.io/badge/Prophet-4267B2?style=flat&logoColor=white)
 ![statsmodels](https://img.shields.io/badge/statsmodels-8B0000?style=flat&logoColor=white)
+
+**Deep Learning & Generative AI**  
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
 
 **Visualization & BI**  
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
