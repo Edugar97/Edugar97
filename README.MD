@@ -98,6 +98,10 @@ A seven-notebook analytics pipeline taking raw retail data from exploration thro
 Migrated a 900+ line production-planning stored procedure from SQL Server to SAP HANA (SQLScript) using the PACE method. Rewrote the logic with HANA-native, set-based code, validated identical results and cut code complexity by 40–60%. Includes a PACE report, a technical deep-dive with before/after comparisons and sanitized SQL excerpts.  
 `SQL Server` · `SAP HANA` · `SQLScript` · `PACE`
 
+###  [Hours-Based Payroll Automation](https://github.com/Edugar97/hours-based-payroll-automation)
+Clean-room re-implementation, on synthetic data, of a payroll close I run in production with a **Claude agent** and a read-only SAP connector. Turns **minute-exact ERP hours** into El Salvador's ISSS/AFP filing, allocates cost by **real hours instead of a fixed percentage**, and builds SAP Business One journal entries, with 10 automatic validations and people at the checkpoints: **8–10 h of manual work a month down to ~1.5–2 h** (estimate).  
+`Python` · `pandas` · `SAP Business One` · `Claude` · `pytest`
+
 
 
 
